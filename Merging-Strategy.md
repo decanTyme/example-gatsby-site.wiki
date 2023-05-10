@@ -11,6 +11,6 @@ Git allows for some flexible merging strategies that allow it to work on teams o
       ```
       Where `N` is the PR number.
 
-    * New commits from the develop branch that will be released to production should also be merged normally with the same commit message format.
+    * New commits from the develop branch that are to be released to production should also be merged normally with the same commit message format.
 
 Note that branches that target the main and develop branches must be merged through a pull request.
