@@ -5,6 +5,6 @@
 
 **Welcome to the ICpEP-SE USTP-CDO Official Website Wiki!** 👋
 
-Here, we outline detailed information that are crucial to the website's function and the best practices for keeping it up to date, as well as the nitty-gritty details for the developers that will be taking on the task of maintaining it. Information on how to use the Content Management System (CMS) effectively will also be provided. 
+Here, we outline information that are crucial to the website's function and the best practices for keeping it up to date, as well as the nitty-gritty details for the developers that will be taking on the task of maintaining it. Information on how to use the Content Management System (CMS) effectively will also be provided. 
 
 This should be updated regularly as requirements change.
