@@ -7,5 +7,5 @@
 
 Here, we outline information that are crucial for the website's functions, as well as the nitty-gritty details for the developers that will be taking on the task of maintaining it. This should be updated regularly as requirements change.
 
-> This wiki is only a documentation for the website. For information on how to contribute, please refer to the [contributing guidelines](https://github.com/icpepseustp/official-website/blob/main/CONTRIBUTING.md).
+> This wiki only serves as a documentation for the website. For information on how to contribute, please refer to the [contributing guidelines](https://github.com/icpepseustp/official-website/blob/main/CONTRIBUTING.md).
 
