@@ -1,0 +1,1 @@
+This wiki only serves as a documentation for the website. For information on how to contribute, please refer to the [contributing guidelines](https://github.com/icpepseustp/official-website/blob/main/CONTRIBUTING.md).
