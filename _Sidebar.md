@@ -1,1 +1,1 @@
-![node-current](https://img.shields.io/node/v/gatsby) ![yarn-current](https://img.shields.io/badge/Yarn-v1-blue)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/icpepseustp/official-website)
