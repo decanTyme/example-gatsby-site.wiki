@@ -1,1 +1,1 @@
-Developer docs on the actual code that expand on the existing JSDocs will be placed here.
+Developer docs on the actual code that expands on the existing JSDocs will be placed here.
