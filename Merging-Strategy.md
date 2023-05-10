@@ -1,6 +1,6 @@
 _This supplements information in the [contributing guidelines](https://github.com/icpepseustp/official-website/blob/main/CONTRIBUTING.md) so please make sure to read those beforehand._
 
-Git allows for some flexible merging strategies that allow it to work on teams of all sizes and requirements. However, having a firm and documented merging strategy will enable a much cleaner and efficient flow of contribution and, overall, reduce the overhead for maintainers. As such, the guidelines below should be strictly followed:
+Git allows for some flexible merging strategies that allow it to work on teams of all sizes and requirements. However, having a firm and documented merging strategy will enable a much cleaner and efficient flow of contribution and, all in all, reduce the overhead for maintainers. As such, the guidelines below should be strictly followed:
 
 * New features, bugfixes, and maintenance commits **must** be targeted to the `qa` develop branch and must be merged with the `Squash and merge` option. Only critical hotfixes can be directly merged to the main branch.
 * The main and develop branches must be kept in sync regularly or according to release schedules:
