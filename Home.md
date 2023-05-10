@@ -5,4 +5,4 @@
 
 **Welcome to the ICpEP-SE USTP-CDO Official Website Wiki!** 👋
 
-Here, we outline information that are crucial for the website's functions, as well as the nitty-gritty details for the developers that will be taking on the task of maintaining it. This should be updated regularly as requirements change.
+Here, we outline information that are crucial to the website's functions, as well as the nitty-gritty details for the developers that will be taking on the task of maintaining it. Information regarding the use of the Content Management System (CMS) will also be provided. This should be updated regularly as requirements change.
