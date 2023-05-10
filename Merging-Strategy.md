@@ -2,7 +2,7 @@ _This supplements information in the [contributing guidelines](https://github.co
 
 Git allows for some flexible merging strategies that allow it to work on teams of all sizes and requirements. However, having a firm and documented merging strategy will enable a much cleaner and efficient flow of contribution and, all in all, reduce the overhead for maintainers. As such, the guidelines below should be strictly followed:
 
-* New features, bugfixes, and maintenance commits **must** be targeted to the `qa` develop branch and must be merged with the `Squash and merge` option. Only critical hotfixes can be merged directly to the main branch.
+* New features, bugfixes, and maintenance commits **must** be targeted to the develop branch and must be merged with the `Squash and merge` option. Only critical hotfixes can be merged directly to the main branch.
 * The main and develop branches must be kept in sync regularly or according to release schedules:
     * New commits from the main branch should be merged normally (via a merge commit) and the commit message **must** be in the format:
 
